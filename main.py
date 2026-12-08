@@ -1,4 +1,4 @@
-"""Exact 0/1 knapsack solver: reads T cases from stdin, prints optima.
+"""Exact 0/1 knapsack solver entry: reads T cases, prints optima.
 
 Strategy is chosen per instance by estimated cost:
 - meet-in-the-middle for n <= 44,
